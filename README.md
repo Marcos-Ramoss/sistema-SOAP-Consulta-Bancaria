@@ -291,28 +291,4 @@ O sistema possui logging detalhado:
 - **WARN**: Contas não encontradas
 - **ERROR**: Exceções e falhas
 
-## 🤝 Contribuição
-
-1. Fork o projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
-## 👥 Autores
-
-- **Marcos Oliveira** - *Desenvolvimento inicial* - [GitHub](https://github.com/Marcos-Ramoss)
-
-## 📞 Suporte
-
-Para dúvidas ou suporte:
-- 📧 Email: suporte@exemplo.com
-- 🐛 Issues: [GitHub Issues](https://github.com/usuario/repositorio/issues)
-
----
-
 **Desenvolvido com ❤️ usando Spring Boot e Java 17**
