@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  ws:
+    path: /ws
+
+logging:
+  level:
+    com.consultarconta: DEBUG
+    org.springframework.ws: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"

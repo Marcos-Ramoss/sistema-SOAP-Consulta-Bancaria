@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tns="http://consultarconta.com/soap"
+           targetNamespace="http://consultarconta.com/soap"
+           elementFormDefault="qualified">
+
+    <!-- Elemento para requisição de consulta -->
+    <xs:element name="ConsultarContaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="numeroConta" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Elemento para resposta da consulta -->
+    <xs:element name="ConsultarContaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="conta" type="tns:Conta"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Tipo Conta -->
+    <xs:complexType name="Conta">
+        <xs:sequence>
+            <xs:element name="numeroConta" type="xs:string"/>
+            <xs:element name="titular" type="xs:string"/>
+            <xs:element name="saldo" type="xs:decimal"/>
+            <xs:element name="tipoConta" type="tns:TipoConta"/>
+            <xs:element name="agencia" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Enum TipoConta -->
+    <xs:simpleType name="TipoConta">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="CORRENTE"/>
+            <xs:enumeration value="POUPANCA"/>
+            <xs:enumeration value="SALARIO"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Elemento para erro -->
+    <xs:element name="ContaNaoEncontradaFault">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="codigo" type="xs:string"/>
+                <xs:element name="mensagem" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
